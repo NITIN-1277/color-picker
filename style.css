@@ -1,0 +1,126 @@
+/* Basic Reset & Body Styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #a8c0ff, #3f2b96); /* Initial subtle background gradient */
+    color: #fff;
+    transition: background 0.8s ease-in-out; /* Smooth background transition */
+    font-size: 1.1em; /* Medium-large font size */
+    overflow-x: hidden; /* Prevent horizontal scroll */
+}
+
+/* Heading Styling */
+h1 {
+    font-size: 2.8em; /* Large heading */
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+/* App Container Styling */
+.app-container {
+    background: rgba(255, 255, 255, 0.1); /* Slightly visible background for the container */
+    padding: 40px; /* Extra padding */
+    border-radius: 20px; /* Rounded corners */
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2); /* Subtle shadow */
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    display: flex;
+    flex-direction: column; /* Default column layout */
+    align-items: center;
+    gap: 30px; /* Spacing between elements */
+    max-width: 90%; /* Max width for responsiveness */
+    width: 500px; /* Fixed width for larger screens */
+    box-sizing: border-box; /* Include padding in width */
+}
+
+/* Mood Selector Buttons */
+.mood-selector {
+    display: flex;
+    flex-wrap: wrap; /* Allow buttons to wrap on smaller screens */
+    justify-content: center;
+    gap: 15px; /* Spacing between buttons */
+}
+
+.mood-button {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(5px); /* Subtle blur for glassmorphism effect on buttons */
+    -webkit-backdrop-filter: blur(5px); /* Safari support */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.mood-button:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    transform: translateY(-3px);
+}
+
+.mood-button:active {
+    background-color: rgba(255, 255, 255, 0.4);
+    transform: translateY(0);
+}
+
+/* Glassmorphic Card for Mood Display */
+.glassmorphic-card {
+    background: rgba(255, 255, 255, 0.15); /* Translucent background */
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px); /* Core glassmorphism blur effect */
+    -webkit-backdrop-filter: blur(10px); /* Safari support */
+    padding: 30px;
+    text-align: center;
+    min-height: 120px; /* Ensure card has a minimum height */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%; /* Take full width of parent */
+    box-sizing: border-box; /* Include padding in width */
+    font-size: 1.2em;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+/* Copyright Text */
+.copyright {
+    margin-top: 40px;
+    font-size: 0.9em;
+    color: rgba(255, 255, 255, 0.7);
+    text-align: center;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2em;
+    }
+
+    .app-container {
+        padding: 25px;
+        width: 95%; /* Adjust width for smaller screens */
+        max-width: unset; /* Remove max-width on smaller screens */
+        margin: 0 15px; /* Add horizontal margin */
+    }
+
+    .mood-button {
+        padding: 12px 20px;
+        font-size: 1em;
+        flex-grow: 1; /* Allow buttons to grow and fill space */
+    }
+
+    .glassmorphic-card {
+        padding: 20px;
+        font-size: 1em;
+    }
+}
